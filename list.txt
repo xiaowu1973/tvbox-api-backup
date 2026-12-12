@@ -37,7 +37,7 @@ FongMI线路.json|20261212|9.2K|https://gh-proxy.com/raw.githubusercontent.com//
 高天流云_XYQ.json|20261212|19.6K|https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json
 凯弟1线.json|20261212|20.9K|https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json
 肥猫.json|20261212|16.1K|http://肥猫.net/tv
-小虎斑.json|20261212|36.8K|http://hb.小虎斑.site:25252/仅供测试
+小虎斑.json|20261212|37.1K|http://hb.小虎斑.site:25252/仅供测试
 王二小3线.json|20261212|23.5K|http://tvbox.王二小放牛娃.top
 香雅情.json|20261212|21.1K|https://play.iptv365.org/香雅情/api.json
 摸鱼5线.json|20261212|28.0K|http://www.y456y.com
